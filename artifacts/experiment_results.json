@@ -1,0 +1,52 @@
+[
+  {
+    "experiment": "LogisticRegression_baseline",
+    "val_auc": 0.7337858309982327,
+    "test_auc": 0.71012121950695
+  },
+  {
+    "experiment": "LogisticRegression_engineered",
+    "val_auc": 0.7337858309982327,
+    "test_auc": 0.71012121950695
+  },
+  {
+    "experiment": "RandomForest_default",
+    "val_auc": 0.7617574399837476,
+    "test_auc": 0.758985369070746
+  },
+  {
+    "experiment": "RandomForest_tuned",
+    "val_auc": 0.778420972020852,
+    "test_auc": 0.775748356619044,
+    "best_params": {
+      "clf__n_estimators": 500,
+      "clf__min_samples_split": 10,
+      "clf__max_features": "sqrt",
+      "clf__max_depth": 12
+    }
+  },
+  {
+    "experiment": "SVM_rbf_tuned",
+    "val_auc": 0.7382520829415047,
+    "test_auc": 0.7200739790249393,
+    "best_params": {
+      "clf__C": 1,
+      "clf__gamma": "scale"
+    }
+  },
+  {
+    "experiment": "DL_Sequential_baseline",
+    "val_auc": 0.7861801981925964,
+    "test_auc": 0.7771562520161435
+  },
+  {
+    "experiment": "DL_Functional_skip",
+    "val_auc": 0.7704815864562988,
+    "test_auc": 0.7570884379099492
+  },
+  {
+    "experiment": "Transfer_autoencoder",
+    "val_auc": 0.7756019830703735,
+    "test_auc": 0.7635226058968164
+  }
+]
